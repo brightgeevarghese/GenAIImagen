@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "126536647469",
+    "project_id": "genaidemo-951dc",
+    "storage_bucket": "genaidemo-951dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:126536647469:android:635567b087869c708609a4",
+        "android_client_info": {
+          "package_name": "com.bright.genaidemo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBwuABOFH5HeY3FddvBq7qZnbSIoRaW1g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
